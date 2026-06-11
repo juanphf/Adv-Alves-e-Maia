@@ -155,7 +155,7 @@ export default function Contato() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-brand-gold/20 h-56 md:h-64 w-full group mt-12 hidden lg:block">
               <div className="absolute inset-0 bg-brand-dark/40 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15875.986794503259!2d-35.2045!3d-5.7944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNcKwNDcnMzkuOCJTIDM1wrAxMicyMC4yIlc!5e0!3m2!1spt-BR!2sbr!4v1610000000000"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.184594597774!2d-35.227200688946404!3d-5.82957965744575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b2556540e31657%3A0x60cd0fcaed7a81a8!2sRua%20Estudante%20-%20Rua%20Walflan%20Galv%C3%A3o%20dos%20Santos%2C%201496%20-%20Candel%C3%A1ria%2C%20Natal%20-%20RN%2C%2059064-260!5e0!3m2!1spt-BR!2sbr!4v1781200731632!5m2!1spt-BR!2sbr"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
