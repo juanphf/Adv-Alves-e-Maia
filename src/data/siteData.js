@@ -5,9 +5,14 @@ export const SITE_DATA = {
     mensagemPadrao: "Olá! Gostaria de solicitar uma avaliação do meu caso.",
     email: "contato@alvesemaiaadvogados.com",
   },
+  // redesSociais: {
+  //   instagramArroba: "@alvesemaia.adv",
+  //   instagramLink: "https://instagram.com/alvesemaia.adv",
+  //   linkedin: "https://linkedin.com/company/alves-e-maia-advogados"
+  // }
   redesSociais: {
-    instagramArroba: "@alvesemaia.adv",
-    instagramLink: "https://instagram.com/alvesemaia.adv",
-    linkedin: "https://linkedin.com/company/alves-e-maia-advogados"
+    instagramArroba: "",
+    instagramLink: "",
+    linkedin: ""
   }
 };

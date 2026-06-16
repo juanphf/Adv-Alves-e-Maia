@@ -1,6 +1,7 @@
 // src/data/areasData.js
 import imgHero from '../assets/img/canetas.png';
-
+import advMatheus from '../assets/img/adv_matheus.jpeg';
+import advDiego from '../assets/img/adv_diego.jpeg';
 
 export const areasData = {
   civil: {
@@ -32,7 +33,8 @@ export const areasData = {
         titulo: "Indenizações (Dano Moral e Material)",
         desc: "Você teve seu nome negativado indevidamente, sofreu um acidente de trânsito, foi vítima de um erro médico ou teve prejuízos por serviços mal prestados."
       }
-    ]
+    ],
+    advResponsavel: { adv: "Diego Alves", foto: advDiego }
   },
   penal: {
     id: "penal",
@@ -63,7 +65,8 @@ export const areasData = {
         titulo: "Acusações Econômicas e Empresariais",
         desc: "Acusações de sonegação fiscal, lavagem de dinheiro ou fraudes envolvendo você ou sua empresa."
       }
-    ]
+    ],
+    advResponsavel: { adv: "Diego Alves", foto: advDiego }
   },
   consumidor: {
     id: "consumidor",
@@ -94,7 +97,8 @@ export const areasData = {
         titulo: "Abusos em Planos de Saúde",
         desc: "Ações urgentes (liminares) para reverter negativas de cirurgias, internações, medicamentos de alto custo ou exames essenciais."
       }
-    ]
+    ],
+    advResponsavel: { adv: "Matheus Alves", foto: advMatheus }
   },
   administrativo: {
     id: "administrativo",
@@ -125,6 +129,7 @@ export const areasData = {
         titulo: "Concursos Públicos",
         desc: "Atuação judicial e administrativa contra reprovações indevidas em exames médicos, testes físicos (TAF) e anulação de questões de provas."
       }
-    ]
+    ],
+    advResponsavel: { adv: "Matheus Alves", foto: advMatheus }
   }
 };
